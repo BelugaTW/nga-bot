@@ -1,0 +1,3002 @@
+[
+  {
+    "input": "https://music.youtube.com/playlist?list=PLRS2nRJIHZIg",
+    "extract_flat": "in_playlist",
+    "_type": "playlist",
+    "id": "PLRS2nRJIHZIg",
+    "title": "p1@n0",
+    "extractor_key": "YoutubeTab",
+    "webpage_url": "https://www.youtube.com/playlist?list=PLRS2nRJIHZIg",
+    "url": null,
+    "playlist_count": 51,
+    "availability": "public",
+    "entries": [
+      {
+        "_type": "url",
+        "id": "nK1JGIP576s",
+        "title": "空奏列車 - Orangestar (Piano Cover)",
+        "url": "https://music.youtube.com/watch?v=nK1JGIP576s",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 254
+      },
+      {
+        "_type": "url",
+        "id": "6_Gg4_94srw",
+        "title": "Shura - Yorushika (Piano Cover)",
+        "url": "https://music.youtube.com/watch?v=6_Gg4_94srw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 242
+      },
+      {
+        "_type": "url",
+        "id": "X7U2ewsLzyM",
+        "title": "「DAYBREAK FRONTLINE」 を弾いてみた 【ピアノ】",
+        "url": "https://music.youtube.com/watch?v=X7U2ewsLzyM",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 227
+      },
+      {
+        "_type": "url",
+        "id": "RjnvISzSU7A",
+        "title": "Sousou no Frieren OP - \"lulu.\" / Mrs.GREEN APPLE - Advanced Piano Solo｜SLSMusic",
+        "url": "https://music.youtube.com/watch?v=RjnvISzSU7A",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 330
+      },
+      {
+        "_type": "url",
+        "id": "6VnC8pmPVjQ",
+        "title": "【ピアノカバー】天国へ行こうLet's Go To Heaven【piano cover】",
+        "url": "https://music.youtube.com/watch?v=6VnC8pmPVjQ",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 307
+      },
+      {
+        "_type": "url",
+        "id": "28OppJznGcQ",
+        "title": "Night Sky Patrol of Tomorrow - Orangestar (Piano Cover) [Asuno Yozora Shoukaihan] / 深根",
+        "url": "https://music.youtube.com/watch?v=28OppJznGcQ",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 187
+      },
+      {
+        "_type": "url",
+        "id": "I-rzHBySupc",
+        "title": "[Piano Cover] 久石讓 Joe Hisaishi - 菊次郎的夏天(Summer)｜一聽前奏就知道的旋律",
+        "url": "https://music.youtube.com/watch?v=I-rzHBySupc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 153
+      },
+      {
+        "_type": "url",
+        "id": "IpqXGZK8PPE",
+        "title": "【ピアノ】抜錨／ナナホシ管弦楽団 を弾いてみた。",
+        "url": "https://music.youtube.com/watch?v=IpqXGZK8PPE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 219
+      },
+      {
+        "_type": "url",
+        "id": "1gLSkkzrozw",
+        "title": "【ピアノ】だれかの心臓になれたなら／ユリイ・カノン を弾いてみた。",
+        "url": "https://music.youtube.com/watch?v=1gLSkkzrozw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 263
+      },
+      {
+        "_type": "url",
+        "id": "FFAXkMvVwrE",
+        "title": "Ontology - Rain Drops (Piano Cover)",
+        "url": "https://music.youtube.com/watch?v=FFAXkMvVwrE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 348
+      },
+      {
+        "_type": "url",
+        "id": "Kb7RAg3kEJ0",
+        "title": "Flower Dance (DJ Okawari)",
+        "url": "https://music.youtube.com/watch?v=Kb7RAg3kEJ0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 279
+      },
+      {
+        "_type": "url",
+        "id": "HFS0HAynC6k",
+        "title": "Rokudenashi (ロクデナシ) | The Voice (ただ声一つ) | Piano Cover",
+        "url": "https://music.youtube.com/watch?v=HFS0HAynC6k",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 173
+      },
+      {
+        "_type": "url",
+        "id": "EpDvg215Hvc",
+        "title": "Escort | DOVA-SYNDROME BGM | Piano Cover",
+        "url": "https://music.youtube.com/watch?v=EpDvg215Hvc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 122
+      },
+      {
+        "_type": "url",
+        "id": "muxa2ZGKfag",
+        "title": "DAYBREAK FRONTLINE - Orangestar (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=muxa2ZGKfag",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 225
+      },
+      {
+        "_type": "url",
+        "id": "pzM6T5a747U",
+        "title": "Anohana ED「secret base ～君がくれたもの～」Ru's Piano Cover",
+        "url": "https://music.youtube.com/watch?v=pzM6T5a747U",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 397
+      },
+      {
+        "_type": "url",
+        "id": "wwrrDxhTBj8",
+        "title": "【Piano Cover】馬克西姆 Maksim  - 克羅埃西亞狂想曲/Croatian Rhapsody｜高音質/附譜｜超好聽的鋼琴曲｜ Nice piano sheets 改編版",
+        "url": "https://music.youtube.com/watch?v=wwrrDxhTBj8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 214
+      },
+      {
+        "_type": "url",
+        "id": "dJ0Xcu0vJNU",
+        "title": "Sincerely - Violet Evergarden OP [Piano]",
+        "url": "https://music.youtube.com/watch?v=dJ0Xcu0vJNU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 519
+      },
+      {
+        "_type": "url",
+        "id": "FRkZi3ZXrVc",
+        "title": "Surges - Orangestar (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=FRkZi3ZXrVc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 160
+      },
+      {
+        "_type": "url",
+        "id": "bDB0S66oUk8",
+        "title": "Bocchi the Rock! Ep. 12 Live Song - \"Never forget\" - Piano Cover / Kessoku Band",
+        "url": "https://music.youtube.com/watch?v=bDB0S66oUk8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 230
+      },
+      {
+        "_type": "url",
+        "id": "MWQK8hRauP8",
+        "title": "【ピアノ】ヴィラン／てにをは を弾いてみた。",
+        "url": "https://music.youtube.com/watch?v=MWQK8hRauP8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 206
+      },
+      {
+        "_type": "url",
+        "id": "i3wk3BTRgU0",
+        "title": "Drowning Love (溺れるナイフ) | Chasing Kou | Piano Cover",
+        "url": "https://music.youtube.com/watch?v=i3wk3BTRgU0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 121
+      },
+      {
+        "_type": "url",
+        "id": "zdJU02V4j2o",
+        "title": "Rollin Girl - wowaka (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=zdJU02V4j2o",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 207
+      },
+      {
+        "_type": "url",
+        "id": "ab1oN9W-PQg",
+        "title": "【楽譜あり】Petals / Orangestar ピアノアレンジ",
+        "url": "https://music.youtube.com/watch?v=ab1oN9W-PQg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 174
+      },
+      {
+        "_type": "url",
+        "id": "8Bkp3xLbVk0",
+        "title": "【ピアノ】 君の知らない物語 弾き直してみた【化物語ED】",
+        "url": "https://music.youtube.com/watch?v=8Bkp3xLbVk0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 339
+      },
+      {
+        "_type": "url",
+        "id": "cVYNbdOnwuc",
+        "title": "丸の内サディスティック / 椎名林檎 【ピアノカバー】",
+        "url": "https://music.youtube.com/watch?v=cVYNbdOnwuc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 237
+      },
+      {
+        "_type": "url",
+        "id": "8-_c0HDZI6E",
+        "title": "Into The Night [Yoru ni Kakeru] - YOASOBI (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=8-_c0HDZI6E",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 277
+      },
+      {
+        "_type": "url",
+        "id": "m08E_Kzob_A",
+        "title": "Tony Ann - PULSE (Official Visualizer)",
+        "url": "https://music.youtube.com/watch?v=m08E_Kzob_A",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 163
+      },
+      {
+        "_type": "url",
+        "id": "0wir-emCV5A",
+        "title": "Song to the Mirrored Moon (\"Columbina: To Where She Flies\") /Genshin Impact INSANE Piano Arrangement",
+        "url": "https://music.youtube.com/watch?v=0wir-emCV5A",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 221
+      },
+      {
+        "_type": "url",
+        "id": "oBbxcbjz2eI",
+        "title": "【ZTMY】暗く黒く - ずっと真夜中でいいのに。/ ZUTOMAYO - DARKEN【Piano Cover】",
+        "url": "https://music.youtube.com/watch?v=oBbxcbjz2eI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 265
+      },
+      {
+        "_type": "url",
+        "id": "tbdwPBfgGWk",
+        "title": "Ikanaide - Sohta (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=tbdwPBfgGWk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 210
+      },
+      {
+        "_type": "url",
+        "id": "NzFLdp7R23o",
+        "title": "「コウを追いかけて」映画『溺れるナイフ』より《楽譜あり》耳コピピアノ - CANACANA",
+        "url": "https://music.youtube.com/watch?v=NzFLdp7R23o",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 135
+      },
+      {
+        "_type": "url",
+        "id": "VS7VQSKYKQ0",
+        "title": "Tony Ann – RUSH OF LIFE (Official Piano Tutorial)",
+        "url": "https://music.youtube.com/watch?v=VS7VQSKYKQ0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 162
+      },
+      {
+        "_type": "url",
+        "id": "T8bwsBGbmpU",
+        "title": "\"I NEED U\" Piano cover 피아노 커버 - BTS 방탄소년단",
+        "url": "https://music.youtube.com/watch?v=T8bwsBGbmpU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 236
+      },
+      {
+        "_type": "url",
+        "id": "EkisvG986Bs",
+        "title": "Say it. - Yorushika (piano cover) [Itte.] / 深根",
+        "url": "https://music.youtube.com/watch?v=EkisvG986Bs",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 263
+      },
+      {
+        "_type": "url",
+        "id": "VAwjELsTMAk",
+        "title": "ATEEZ - INCEPTION | Piano Cover by Pianella Piano",
+        "url": "https://music.youtube.com/watch?v=VAwjELsTMAk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 228
+      },
+      {
+        "_type": "url",
+        "id": "ddzQqXn1LUA",
+        "title": "Robert Miles - Children (Piano Version)",
+        "url": "https://music.youtube.com/watch?v=ddzQqXn1LUA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 247
+      },
+      {
+        "_type": "url",
+        "id": "9ZH-QvunOZc",
+        "title": "【ピアノ】蜜月アン・ドゥ・トロワ ／ DATEKEN を弾いてみた。",
+        "url": "https://music.youtube.com/watch?v=9ZH-QvunOZc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 264
+      },
+      {
+        "_type": "url",
+        "id": "rvp32aer3eE",
+        "title": "Summertime Record - Jin (Piano Cover)",
+        "url": "https://music.youtube.com/watch?v=rvp32aer3eE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 286
+      },
+      {
+        "_type": "url",
+        "id": "-wV_oNUjdtI",
+        "title": "【楽譜あり】四季刻歌/綿飴 feat. IA（ピアノソロ中級～上級）【ピアノアレンジ楽譜】Shiki Toki Uta - Wataame",
+        "url": "https://music.youtube.com/watch?v=-wV_oNUjdtI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 239
+      },
+      {
+        "_type": "url",
+        "id": "ZG5S434Muc8",
+        "title": "Alex Warren - Ordinary | Piano cover",
+        "url": "https://music.youtube.com/watch?v=ZG5S434Muc8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 195
+      },
+      {
+        "_type": "url",
+        "id": "LmB07WMLAcE",
+        "title": "【楽譜あり】Surges/Orangestar（ピアノソロ中級～上級）feat. 夏背 & ルワン-ボカロ【ピアノアレンジ楽譜】",
+        "url": "https://music.youtube.com/watch?v=LmB07WMLAcE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 131
+      },
+      {
+        "_type": "url",
+        "id": "kaojx2kAerg",
+        "title": "Zangemairi - Hanyuu Maigo (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=kaojx2kAerg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 209
+      },
+      {
+        "_type": "url",
+        "id": "s-8WO5t5QNk",
+        "title": "【ピアノ】天ノ弱／164 feat.GUMI を弾いてみた。",
+        "url": "https://music.youtube.com/watch?v=s-8WO5t5QNk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 188
+      },
+      {
+        "_type": "url",
+        "id": "iTLWIC0tgD8",
+        "title": "「アイデンティティ」を弾いてみた【ピアノ】",
+        "url": "https://music.youtube.com/watch?v=iTLWIC0tgD8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 165
+      },
+      {
+        "_type": "url",
+        "id": "qG2NgKe7XDM",
+        "title": "回る空うさぎ/ Orangestar 【ピアノカバー】",
+        "url": "https://music.youtube.com/watch?v=qG2NgKe7XDM",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 176
+      },
+      {
+        "_type": "url",
+        "id": "9q_rd1lyiBM",
+        "title": "Patchwork Staccato - toa (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=9q_rd1lyiBM",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 254
+      },
+      {
+        "_type": "url",
+        "id": "sIkD8WolBrA",
+        "title": "Kenshi Yonezu & Masaki Suda - Haiirotoao - Advanced Piano Solo",
+        "url": "https://music.youtube.com/watch?v=sIkD8WolBrA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 369
+      },
+      {
+        "_type": "url",
+        "id": "w7wQu_DD8CE",
+        "title": "「ヒバナ (Hibana)」を弾いてみた【ピアノ】",
+        "url": "https://music.youtube.com/watch?v=w7wQu_DD8CE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 215
+      },
+      {
+        "_type": "url",
+        "id": "6iGVSzLjW5w",
+        "title": "【Orangestar、夏背】 MOON-VINE弾いてみた【ピアノ】",
+        "url": "https://music.youtube.com/watch?v=6iGVSzLjW5w",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 238
+      },
+      {
+        "_type": "url",
+        "id": "6pul7vul7BA",
+        "title": "flos - R Sound Design (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=6pul7vul7BA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 298
+      },
+      {
+        "_type": "url",
+        "id": "9ELaTGB32kw",
+        "title": "Drowning Love - Chasing Kou",
+        "url": "https://music.youtube.com/watch?v=9ELaTGB32kw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 114
+      }
+    ]
+  },
+  {
+    "input": "https://music.youtube.com/playlist?list=PLRUpITKq4Rhr6VaItIHJ_4bQWQ-xN-lWp",
+    "extract_flat": "in_playlist",
+    "_type": "playlist",
+    "id": "PLRUpITKq4Rhr6VaItIHJ_4bQWQ-xN-lWp",
+    "title": "完全法克",
+    "extractor_key": "YoutubeTab",
+    "webpage_url": "https://www.youtube.com/playlist?list=PLRUpITKq4Rhr6VaItIHJ_4bQWQ-xN-lWp",
+    "url": null,
+    "playlist_count": 82,
+    "availability": "public",
+    "entries": [
+      {
+        "_type": "url",
+        "id": "TmOxWzPJYDg",
+        "title": "MOVE YOUR HIPS",
+        "url": "https://music.youtube.com/watch?v=TmOxWzPJYDg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 99
+      },
+      {
+        "_type": "url",
+        "id": "sjmcXTn7rqI",
+        "title": "Fendi 2",
+        "url": "https://music.youtube.com/watch?v=sjmcXTn7rqI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 91
+      },
+      {
+        "_type": "url",
+        "id": "gwcGlvbeAjo",
+        "title": "ADRENALINA",
+        "url": "https://music.youtube.com/watch?v=gwcGlvbeAjo",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 99
+      },
+      {
+        "_type": "url",
+        "id": "M0aRqa7WB2U",
+        "title": "HU HU HU HU",
+        "url": "https://music.youtube.com/watch?v=M0aRqa7WB2U",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 68
+      },
+      {
+        "_type": "url",
+        "id": "nw3Pbqpnq_I",
+        "title": "CALA BOCA PXTA (Slowed)",
+        "url": "https://music.youtube.com/watch?v=nw3Pbqpnq_I",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 82
+      },
+      {
+        "_type": "url",
+        "id": "X5H9Qkep8RY",
+        "title": "CALA BOCA",
+        "url": "https://music.youtube.com/watch?v=X5H9Qkep8RY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 74
+      },
+      {
+        "_type": "url",
+        "id": "6dgnS9kuFBY",
+        "title": "Tipo Nino Vs Kabrinha (Slowed)",
+        "url": "https://music.youtube.com/watch?v=6dgnS9kuFBY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 222
+      },
+      {
+        "_type": "url",
+        "id": "Q5_L-cQ9N24",
+        "title": "GAST (Slowed)",
+        "url": "https://music.youtube.com/watch?v=Q5_L-cQ9N24",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 130
+      },
+      {
+        "_type": "url",
+        "id": "y5DXZbdO6Bg",
+        "title": "DEFF (Slowed)",
+        "url": "https://music.youtube.com/watch?v=y5DXZbdO6Bg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 110
+      },
+      {
+        "_type": "url",
+        "id": "BLqxSY9x1kc",
+        "title": "SILENT (Slowed)",
+        "url": "https://music.youtube.com/watch?v=BLqxSY9x1kc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 95
+      },
+      {
+        "_type": "url",
+        "id": "QJJQi5i1KWw",
+        "title": "WANNA",
+        "url": "https://music.youtube.com/watch?v=QJJQi5i1KWw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 125
+      },
+      {
+        "_type": "url",
+        "id": "XyMFRFh_6jU",
+        "title": "MIYRA",
+        "url": "https://music.youtube.com/watch?v=XyMFRFh_6jU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 129
+      },
+      {
+        "_type": "url",
+        "id": "x3gFWay_4I8",
+        "title": "LIGHT (Slowed)",
+        "url": "https://music.youtube.com/watch?v=x3gFWay_4I8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 152
+      },
+      {
+        "_type": "url",
+        "id": "JaJoRGgzOL0",
+        "title": "Eu Sento Gabu! (Hardstyle Remix)",
+        "url": "https://music.youtube.com/watch?v=JaJoRGgzOL0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 82
+      },
+      {
+        "_type": "url",
+        "id": "0wpre-9KEgc",
+        "title": "GRAU (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=0wpre-9KEgc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 128
+      },
+      {
+        "_type": "url",
+        "id": "rUMDSrbAuNI",
+        "title": "SOUL (Slowed)",
+        "url": "https://music.youtube.com/watch?v=rUMDSrbAuNI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 92
+      },
+      {
+        "_type": "url",
+        "id": "BDlpJuJaBe4",
+        "title": "VOID (Slowed)",
+        "url": "https://music.youtube.com/watch?v=BDlpJuJaBe4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 135
+      },
+      {
+        "_type": "url",
+        "id": "govZ7zsFrV0",
+        "title": "NIGHTMARE II",
+        "url": "https://music.youtube.com/watch?v=govZ7zsFrV0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 136
+      },
+      {
+        "_type": "url",
+        "id": "0SvaSqCIjb4",
+        "title": "DESIRE",
+        "url": "https://music.youtube.com/watch?v=0SvaSqCIjb4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 100
+      },
+      {
+        "_type": "url",
+        "id": "8jero8Ny8OE",
+        "title": "CYRAX",
+        "url": "https://music.youtube.com/watch?v=8jero8Ny8OE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 92
+      },
+      {
+        "_type": "url",
+        "id": "6TCKlNAVGME",
+        "title": "PUCH II",
+        "url": "https://music.youtube.com/watch?v=6TCKlNAVGME",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 104
+      },
+      {
+        "_type": "url",
+        "id": "y5UZ-VjA8uI",
+        "title": "LUMI (Slowed)",
+        "url": "https://music.youtube.com/watch?v=y5UZ-VjA8uI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 118
+      },
+      {
+        "_type": "url",
+        "id": "jB8mGXuYTSg",
+        "title": "VISION II (Slowed)",
+        "url": "https://music.youtube.com/watch?v=jB8mGXuYTSg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 137
+      },
+      {
+        "_type": "url",
+        "id": "N5kcpkQuNv8",
+        "title": "VISION (Slowed)",
+        "url": "https://music.youtube.com/watch?v=N5kcpkQuNv8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 145
+      },
+      {
+        "_type": "url",
+        "id": "vzGKQTmgzvA",
+        "title": "LIMPA (Slowed)",
+        "url": "https://music.youtube.com/watch?v=vzGKQTmgzvA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 105
+      },
+      {
+        "_type": "url",
+        "id": "9ZMeMgpDERs",
+        "title": "HAZA (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=9ZMeMgpDERs",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 166
+      },
+      {
+        "_type": "url",
+        "id": "MssGC_GiMQ4",
+        "title": "PUCH III",
+        "url": "https://music.youtube.com/watch?v=MssGC_GiMQ4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 113
+      },
+      {
+        "_type": "url",
+        "id": "XoNhoKMvVGw",
+        "title": "VAZIO II",
+        "url": "https://music.youtube.com/watch?v=XoNhoKMvVGw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 104
+      },
+      {
+        "_type": "url",
+        "id": "fxuyPBcnzXA",
+        "title": "ACIDO",
+        "url": "https://music.youtube.com/watch?v=fxuyPBcnzXA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 76
+      },
+      {
+        "_type": "url",
+        "id": "aOysIaPMKvE",
+        "title": "STRUCT (Slowed)",
+        "url": "https://music.youtube.com/watch?v=aOysIaPMKvE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 122
+      },
+      {
+        "_type": "url",
+        "id": "F4DaMdsijwE",
+        "title": "VISION",
+        "url": "https://music.youtube.com/watch?v=F4DaMdsijwE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 110
+      },
+      {
+        "_type": "url",
+        "id": "YPYP4Ki5Pt4",
+        "title": "PHASE",
+        "url": "https://music.youtube.com/watch?v=YPYP4Ki5Pt4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 118
+      },
+      {
+        "_type": "url",
+        "id": "rGxqD6ucdZg",
+        "title": "PUCH",
+        "url": "https://music.youtube.com/watch?v=rGxqD6ucdZg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 93
+      },
+      {
+        "_type": "url",
+        "id": "6TM1tnecVh4",
+        "title": "ONYX (Slowed)",
+        "url": "https://music.youtube.com/watch?v=6TM1tnecVh4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 133
+      },
+      {
+        "_type": "url",
+        "id": "SJDtXEQEEQg",
+        "title": "ACIDO III",
+        "url": "https://music.youtube.com/watch?v=SJDtXEQEEQg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 84
+      },
+      {
+        "_type": "url",
+        "id": "iS_8v1tos0U",
+        "title": "AKAI (Slowed)",
+        "url": "https://music.youtube.com/watch?v=iS_8v1tos0U",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 97
+      },
+      {
+        "_type": "url",
+        "id": "grZutDOjAis",
+        "title": "ACIDO 2",
+        "url": "https://music.youtube.com/watch?v=grZutDOjAis",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 83
+      },
+      {
+        "_type": "url",
+        "id": "Wu_wk1k16b8",
+        "title": "WISTED (Slowed)",
+        "url": "https://music.youtube.com/watch?v=Wu_wk1k16b8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 132
+      },
+      {
+        "_type": "url",
+        "id": "gwcuOXNR3js",
+        "title": "HAZA II",
+        "url": "https://music.youtube.com/watch?v=gwcuOXNR3js",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 98
+      },
+      {
+        "_type": "url",
+        "id": "2_iU_uOlB7Y",
+        "title": "VYSE",
+        "url": "https://music.youtube.com/watch?v=2_iU_uOlB7Y",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 92
+      },
+      {
+        "_type": "url",
+        "id": "Vq2cqY4vBkI",
+        "title": "ACIDO III (Slowed)",
+        "url": "https://music.youtube.com/watch?v=Vq2cqY4vBkI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 94
+      },
+      {
+        "_type": "url",
+        "id": "rJUyjMbl078",
+        "title": "ACIDO (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=rJUyjMbl078",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 99
+      },
+      {
+        "_type": "url",
+        "id": "bJdu03BmDLE",
+        "title": "unison",
+        "url": "https://music.youtube.com/watch?v=bJdu03BmDLE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 109
+      },
+      {
+        "_type": "url",
+        "id": "g2l8vMQmsuY",
+        "title": "VYSE (Slowed)",
+        "url": "https://music.youtube.com/watch?v=g2l8vMQmsuY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 103
+      },
+      {
+        "_type": "url",
+        "id": "DVQmSQZDuOs",
+        "title": "HUEGO (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=DVQmSQZDuOs",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 132
+      },
+      {
+        "_type": "url",
+        "id": "fSb4TdhI22U",
+        "title": "Toma Saturno",
+        "url": "https://music.youtube.com/watch?v=fSb4TdhI22U",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 141
+      },
+      {
+        "_type": "url",
+        "id": "xodUZuSLwqA",
+        "title": "LOST IN TIME (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=xodUZuSLwqA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 158
+      },
+      {
+        "_type": "url",
+        "id": "sfkUAMrF8G8",
+        "title": "PSYHO - Slowed",
+        "url": "https://music.youtube.com/watch?v=sfkUAMrF8G8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 107
+      },
+      {
+        "_type": "url",
+        "id": "lYufya-u-ao",
+        "title": "ESTRELA BAILANTE (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=lYufya-u-ao",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 142
+      },
+      {
+        "_type": "url",
+        "id": "SI-SCZ8Ppyk",
+        "title": "DISTY",
+        "url": "https://music.youtube.com/watch?v=SI-SCZ8Ppyk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 93
+      },
+      {
+        "_type": "url",
+        "id": "Ss7xjKj9LdQ",
+        "title": "BORTE",
+        "url": "https://music.youtube.com/watch?v=Ss7xjKj9LdQ",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 87
+      },
+      {
+        "_type": "url",
+        "id": "hOpcm6UM1tM",
+        "title": "LIARY (Slowed)",
+        "url": "https://music.youtube.com/watch?v=hOpcm6UM1tM",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 109
+      },
+      {
+        "_type": "url",
+        "id": "5PUSVRmNArg",
+        "title": "Fendi 2 (Slowed)",
+        "url": "https://music.youtube.com/watch?v=5PUSVRmNArg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 97
+      },
+      {
+        "_type": "url",
+        "id": "gvlVRRC7sXk",
+        "title": "QUANTUM (Slowed)",
+        "url": "https://music.youtube.com/watch?v=gvlVRRC7sXk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 110
+      },
+      {
+        "_type": "url",
+        "id": "GNF5g6EgHWc",
+        "title": "Illusion (Slowed)",
+        "url": "https://music.youtube.com/watch?v=GNF5g6EgHWc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 97
+      },
+      {
+        "_type": "url",
+        "id": "JQvLv6GiNqY",
+        "title": "Piercing Light Funk",
+        "url": "https://music.youtube.com/watch?v=JQvLv6GiNqY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 223
+      },
+      {
+        "_type": "url",
+        "id": "poWinoMOTgU",
+        "title": "QUANTUM",
+        "url": "https://music.youtube.com/watch?v=poWinoMOTgU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 101
+      },
+      {
+        "_type": "url",
+        "id": "Bd5QDzWnD9Y",
+        "title": "unison (Slowed)",
+        "url": "https://music.youtube.com/watch?v=Bd5QDzWnD9Y",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 119
+      },
+      {
+        "_type": "url",
+        "id": "RHXoG6O8XHs",
+        "title": "FOCUS",
+        "url": "https://music.youtube.com/watch?v=RHXoG6O8XHs",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 101
+      },
+      {
+        "_type": "url",
+        "id": "qRN1rYeDoB8",
+        "title": "plan b",
+        "url": "https://music.youtube.com/watch?v=qRN1rYeDoB8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 102
+      },
+      {
+        "_type": "url",
+        "id": "FSVy9wIE_sY",
+        "title": "Fendi 2 (Speedup)",
+        "url": "https://music.youtube.com/watch?v=FSVy9wIE_sY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 85
+      },
+      {
+        "_type": "url",
+        "id": "w9verx87Nvc",
+        "title": "Целуй 2.0",
+        "url": "https://music.youtube.com/watch?v=w9verx87Nvc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 116
+      },
+      {
+        "_type": "url",
+        "id": "WvJpZCvPlos",
+        "title": "TOKYO GAMES #jerseyclub",
+        "url": "https://music.youtube.com/watch?v=WvJpZCvPlos",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 186
+      },
+      {
+        "_type": "url",
+        "id": "nrO6BEO14F8",
+        "title": "STRUCTURE",
+        "url": "https://music.youtube.com/watch?v=nrO6BEO14F8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 102
+      },
+      {
+        "_type": "url",
+        "id": "whHAIZTPhnY",
+        "title": "AMOR DEBIL",
+        "url": "https://music.youtube.com/watch?v=whHAIZTPhnY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 80
+      },
+      {
+        "_type": "url",
+        "id": "9Q4Ew4i5eqQ",
+        "title": "CONTIGO",
+        "url": "https://music.youtube.com/watch?v=9Q4Ew4i5eqQ",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 105
+      },
+      {
+        "_type": "url",
+        "id": "CIFbZIgtRHk",
+        "title": "EXPLICACION",
+        "url": "https://music.youtube.com/watch?v=CIFbZIgtRHk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 111
+      },
+      {
+        "_type": "url",
+        "id": "Wpp18YpZOC4",
+        "title": "LUZ",
+        "url": "https://music.youtube.com/watch?v=Wpp18YpZOC4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 119
+      },
+      {
+        "_type": "url",
+        "id": "wqcjYKcyYO4",
+        "title": "STRUCTURE",
+        "url": "https://music.youtube.com/watch?v=wqcjYKcyYO4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 102
+      },
+      {
+        "_type": "url",
+        "id": "kiMagWktGkw",
+        "title": "VAI TOCAR",
+        "url": "https://music.youtube.com/watch?v=kiMagWktGkw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 112
+      },
+      {
+        "_type": "url",
+        "id": "VTgwvYX3bmY",
+        "title": "POR MI MENTE",
+        "url": "https://music.youtube.com/watch?v=VTgwvYX3bmY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 99
+      },
+      {
+        "_type": "url",
+        "id": "9yu0kz5WgXE",
+        "title": "IG",
+        "url": "https://music.youtube.com/watch?v=9yu0kz5WgXE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 108
+      },
+      {
+        "_type": "url",
+        "id": "EXTR20fy2qs",
+        "title": "ENTAO",
+        "url": "https://music.youtube.com/watch?v=EXTR20fy2qs",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 135
+      },
+      {
+        "_type": "url",
+        "id": "-60Nid5E-_Y",
+        "title": "SEM ESPACO",
+        "url": "https://music.youtube.com/watch?v=-60Nid5E-_Y",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 107
+      },
+      {
+        "_type": "url",
+        "id": "cgf_yLP_NEo",
+        "title": "MURALLA",
+        "url": "https://music.youtube.com/watch?v=cgf_yLP_NEo",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 79
+      },
+      {
+        "_type": "url",
+        "id": "z4qW2JCUGCU",
+        "title": "PLANETA",
+        "url": "https://music.youtube.com/watch?v=z4qW2JCUGCU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 114
+      },
+      {
+        "_type": "url",
+        "id": "UDr0kn5YNVI",
+        "title": "MONTAGEM SONATA (Slowed)",
+        "url": "https://music.youtube.com/watch?v=UDr0kn5YNVI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 115
+      },
+      {
+        "_type": "url",
+        "id": "7srkkjvqe0s",
+        "title": "MONTAGEM ELDER (SLOWED)",
+        "url": "https://music.youtube.com/watch?v=7srkkjvqe0s",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 101
+      },
+      {
+        "_type": "url",
+        "id": "UjDcqypoAyI",
+        "title": "COLOCAD4O",
+        "url": "https://music.youtube.com/watch?v=UjDcqypoAyI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 122
+      },
+      {
+        "_type": "url",
+        "id": "qGrzIP9xK2M",
+        "title": "Montagem Limerencia",
+        "url": "https://music.youtube.com/watch?v=qGrzIP9xK2M",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 82
+      },
+      {
+        "_type": "url",
+        "id": "3GNuL2lu41w",
+        "title": "passion",
+        "url": "https://music.youtube.com/watch?v=3GNuL2lu41w",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 133
+      },
+      {
+        "_type": "url",
+        "id": "sMaU2enZF5w",
+        "title": "Chopin - Fantaisie Impromptu (meganeko Remix)",
+        "url": "https://music.youtube.com/watch?v=sMaU2enZF5w",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 189
+      }
+    ]
+  },
+  {
+    "input": "https://music.youtube.com/watch?v=nK1JGIP576s&list=PLRS2nRJIHZIg",
+    "extract_flat": "in_playlist",
+    "_type": "playlist",
+    "id": "PLRS2nRJIHZIg",
+    "title": "p1@n0",
+    "extractor_key": "YoutubeTab",
+    "webpage_url": "https://www.youtube.com/playlist?list=PLRS2nRJIHZIg",
+    "url": null,
+    "playlist_count": 51,
+    "availability": "public",
+    "entries": [
+      {
+        "_type": "url",
+        "id": "nK1JGIP576s",
+        "title": "空奏列車 - Orangestar (Piano Cover)",
+        "url": "https://music.youtube.com/watch?v=nK1JGIP576s",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 254
+      },
+      {
+        "_type": "url",
+        "id": "6_Gg4_94srw",
+        "title": "Shura - Yorushika (Piano Cover)",
+        "url": "https://music.youtube.com/watch?v=6_Gg4_94srw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 242
+      },
+      {
+        "_type": "url",
+        "id": "X7U2ewsLzyM",
+        "title": "「DAYBREAK FRONTLINE」 を弾いてみた 【ピアノ】",
+        "url": "https://music.youtube.com/watch?v=X7U2ewsLzyM",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 227
+      },
+      {
+        "_type": "url",
+        "id": "RjnvISzSU7A",
+        "title": "Sousou no Frieren OP - \"lulu.\" / Mrs.GREEN APPLE - Advanced Piano Solo｜SLSMusic",
+        "url": "https://music.youtube.com/watch?v=RjnvISzSU7A",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 330
+      },
+      {
+        "_type": "url",
+        "id": "6VnC8pmPVjQ",
+        "title": "【ピアノカバー】天国へ行こうLet's Go To Heaven【piano cover】",
+        "url": "https://music.youtube.com/watch?v=6VnC8pmPVjQ",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 307
+      },
+      {
+        "_type": "url",
+        "id": "28OppJznGcQ",
+        "title": "Night Sky Patrol of Tomorrow - Orangestar (Piano Cover) [Asuno Yozora Shoukaihan] / 深根",
+        "url": "https://music.youtube.com/watch?v=28OppJznGcQ",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 187
+      },
+      {
+        "_type": "url",
+        "id": "I-rzHBySupc",
+        "title": "[Piano Cover] 久石讓 Joe Hisaishi - 菊次郎的夏天(Summer)｜一聽前奏就知道的旋律",
+        "url": "https://music.youtube.com/watch?v=I-rzHBySupc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 153
+      },
+      {
+        "_type": "url",
+        "id": "IpqXGZK8PPE",
+        "title": "【ピアノ】抜錨／ナナホシ管弦楽団 を弾いてみた。",
+        "url": "https://music.youtube.com/watch?v=IpqXGZK8PPE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 219
+      },
+      {
+        "_type": "url",
+        "id": "1gLSkkzrozw",
+        "title": "【ピアノ】だれかの心臓になれたなら／ユリイ・カノン を弾いてみた。",
+        "url": "https://music.youtube.com/watch?v=1gLSkkzrozw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 263
+      },
+      {
+        "_type": "url",
+        "id": "FFAXkMvVwrE",
+        "title": "Ontology - Rain Drops (Piano Cover)",
+        "url": "https://music.youtube.com/watch?v=FFAXkMvVwrE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 348
+      },
+      {
+        "_type": "url",
+        "id": "Kb7RAg3kEJ0",
+        "title": "Flower Dance (DJ Okawari)",
+        "url": "https://music.youtube.com/watch?v=Kb7RAg3kEJ0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 279
+      },
+      {
+        "_type": "url",
+        "id": "HFS0HAynC6k",
+        "title": "Rokudenashi (ロクデナシ) | The Voice (ただ声一つ) | Piano Cover",
+        "url": "https://music.youtube.com/watch?v=HFS0HAynC6k",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 173
+      },
+      {
+        "_type": "url",
+        "id": "EpDvg215Hvc",
+        "title": "Escort | DOVA-SYNDROME BGM | Piano Cover",
+        "url": "https://music.youtube.com/watch?v=EpDvg215Hvc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 122
+      },
+      {
+        "_type": "url",
+        "id": "muxa2ZGKfag",
+        "title": "DAYBREAK FRONTLINE - Orangestar (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=muxa2ZGKfag",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 225
+      },
+      {
+        "_type": "url",
+        "id": "pzM6T5a747U",
+        "title": "Anohana ED「secret base ～君がくれたもの～」Ru's Piano Cover",
+        "url": "https://music.youtube.com/watch?v=pzM6T5a747U",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 397
+      },
+      {
+        "_type": "url",
+        "id": "wwrrDxhTBj8",
+        "title": "【Piano Cover】馬克西姆 Maksim  - 克羅埃西亞狂想曲/Croatian Rhapsody｜高音質/附譜｜超好聽的鋼琴曲｜ Nice piano sheets 改編版",
+        "url": "https://music.youtube.com/watch?v=wwrrDxhTBj8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 214
+      },
+      {
+        "_type": "url",
+        "id": "dJ0Xcu0vJNU",
+        "title": "Sincerely - Violet Evergarden OP [Piano]",
+        "url": "https://music.youtube.com/watch?v=dJ0Xcu0vJNU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 519
+      },
+      {
+        "_type": "url",
+        "id": "FRkZi3ZXrVc",
+        "title": "Surges - Orangestar (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=FRkZi3ZXrVc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 160
+      },
+      {
+        "_type": "url",
+        "id": "bDB0S66oUk8",
+        "title": "Bocchi the Rock! Ep. 12 Live Song - \"Never forget\" - Piano Cover / Kessoku Band",
+        "url": "https://music.youtube.com/watch?v=bDB0S66oUk8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 230
+      },
+      {
+        "_type": "url",
+        "id": "MWQK8hRauP8",
+        "title": "【ピアノ】ヴィラン／てにをは を弾いてみた。",
+        "url": "https://music.youtube.com/watch?v=MWQK8hRauP8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 206
+      },
+      {
+        "_type": "url",
+        "id": "i3wk3BTRgU0",
+        "title": "Drowning Love (溺れるナイフ) | Chasing Kou | Piano Cover",
+        "url": "https://music.youtube.com/watch?v=i3wk3BTRgU0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 121
+      },
+      {
+        "_type": "url",
+        "id": "zdJU02V4j2o",
+        "title": "Rollin Girl - wowaka (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=zdJU02V4j2o",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 207
+      },
+      {
+        "_type": "url",
+        "id": "ab1oN9W-PQg",
+        "title": "【楽譜あり】Petals / Orangestar ピアノアレンジ",
+        "url": "https://music.youtube.com/watch?v=ab1oN9W-PQg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 174
+      },
+      {
+        "_type": "url",
+        "id": "8Bkp3xLbVk0",
+        "title": "【ピアノ】 君の知らない物語 弾き直してみた【化物語ED】",
+        "url": "https://music.youtube.com/watch?v=8Bkp3xLbVk0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 339
+      },
+      {
+        "_type": "url",
+        "id": "cVYNbdOnwuc",
+        "title": "丸の内サディスティック / 椎名林檎 【ピアノカバー】",
+        "url": "https://music.youtube.com/watch?v=cVYNbdOnwuc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 237
+      },
+      {
+        "_type": "url",
+        "id": "8-_c0HDZI6E",
+        "title": "Into The Night [Yoru ni Kakeru] - YOASOBI (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=8-_c0HDZI6E",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 277
+      },
+      {
+        "_type": "url",
+        "id": "m08E_Kzob_A",
+        "title": "Tony Ann - PULSE (Official Visualizer)",
+        "url": "https://music.youtube.com/watch?v=m08E_Kzob_A",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 163
+      },
+      {
+        "_type": "url",
+        "id": "0wir-emCV5A",
+        "title": "Song to the Mirrored Moon (\"Columbina: To Where She Flies\") /Genshin Impact INSANE Piano Arrangement",
+        "url": "https://music.youtube.com/watch?v=0wir-emCV5A",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 221
+      },
+      {
+        "_type": "url",
+        "id": "oBbxcbjz2eI",
+        "title": "【ZTMY】暗く黒く - ずっと真夜中でいいのに。/ ZUTOMAYO - DARKEN【Piano Cover】",
+        "url": "https://music.youtube.com/watch?v=oBbxcbjz2eI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 265
+      },
+      {
+        "_type": "url",
+        "id": "tbdwPBfgGWk",
+        "title": "Ikanaide - Sohta (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=tbdwPBfgGWk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 210
+      },
+      {
+        "_type": "url",
+        "id": "NzFLdp7R23o",
+        "title": "「コウを追いかけて」映画『溺れるナイフ』より《楽譜あり》耳コピピアノ - CANACANA",
+        "url": "https://music.youtube.com/watch?v=NzFLdp7R23o",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 135
+      },
+      {
+        "_type": "url",
+        "id": "VS7VQSKYKQ0",
+        "title": "Tony Ann – RUSH OF LIFE (Official Piano Tutorial)",
+        "url": "https://music.youtube.com/watch?v=VS7VQSKYKQ0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 162
+      },
+      {
+        "_type": "url",
+        "id": "T8bwsBGbmpU",
+        "title": "\"I NEED U\" Piano cover 피아노 커버 - BTS 방탄소년단",
+        "url": "https://music.youtube.com/watch?v=T8bwsBGbmpU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 236
+      },
+      {
+        "_type": "url",
+        "id": "EkisvG986Bs",
+        "title": "Say it. - Yorushika (piano cover) [Itte.] / 深根",
+        "url": "https://music.youtube.com/watch?v=EkisvG986Bs",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 263
+      },
+      {
+        "_type": "url",
+        "id": "VAwjELsTMAk",
+        "title": "ATEEZ - INCEPTION | Piano Cover by Pianella Piano",
+        "url": "https://music.youtube.com/watch?v=VAwjELsTMAk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 228
+      },
+      {
+        "_type": "url",
+        "id": "ddzQqXn1LUA",
+        "title": "Robert Miles - Children (Piano Version)",
+        "url": "https://music.youtube.com/watch?v=ddzQqXn1LUA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 247
+      },
+      {
+        "_type": "url",
+        "id": "9ZH-QvunOZc",
+        "title": "【ピアノ】蜜月アン・ドゥ・トロワ ／ DATEKEN を弾いてみた。",
+        "url": "https://music.youtube.com/watch?v=9ZH-QvunOZc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 264
+      },
+      {
+        "_type": "url",
+        "id": "rvp32aer3eE",
+        "title": "Summertime Record - Jin (Piano Cover)",
+        "url": "https://music.youtube.com/watch?v=rvp32aer3eE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 286
+      },
+      {
+        "_type": "url",
+        "id": "-wV_oNUjdtI",
+        "title": "【楽譜あり】四季刻歌/綿飴 feat. IA（ピアノソロ中級～上級）【ピアノアレンジ楽譜】Shiki Toki Uta - Wataame",
+        "url": "https://music.youtube.com/watch?v=-wV_oNUjdtI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 239
+      },
+      {
+        "_type": "url",
+        "id": "ZG5S434Muc8",
+        "title": "Alex Warren - Ordinary | Piano cover",
+        "url": "https://music.youtube.com/watch?v=ZG5S434Muc8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 195
+      },
+      {
+        "_type": "url",
+        "id": "LmB07WMLAcE",
+        "title": "【楽譜あり】Surges/Orangestar（ピアノソロ中級～上級）feat. 夏背 & ルワン-ボカロ【ピアノアレンジ楽譜】",
+        "url": "https://music.youtube.com/watch?v=LmB07WMLAcE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 131
+      },
+      {
+        "_type": "url",
+        "id": "kaojx2kAerg",
+        "title": "Zangemairi - Hanyuu Maigo (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=kaojx2kAerg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 209
+      },
+      {
+        "_type": "url",
+        "id": "s-8WO5t5QNk",
+        "title": "【ピアノ】天ノ弱／164 feat.GUMI を弾いてみた。",
+        "url": "https://music.youtube.com/watch?v=s-8WO5t5QNk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 188
+      },
+      {
+        "_type": "url",
+        "id": "iTLWIC0tgD8",
+        "title": "「アイデンティティ」を弾いてみた【ピアノ】",
+        "url": "https://music.youtube.com/watch?v=iTLWIC0tgD8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 165
+      },
+      {
+        "_type": "url",
+        "id": "qG2NgKe7XDM",
+        "title": "回る空うさぎ/ Orangestar 【ピアノカバー】",
+        "url": "https://music.youtube.com/watch?v=qG2NgKe7XDM",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 176
+      },
+      {
+        "_type": "url",
+        "id": "9q_rd1lyiBM",
+        "title": "Patchwork Staccato - toa (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=9q_rd1lyiBM",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 254
+      },
+      {
+        "_type": "url",
+        "id": "sIkD8WolBrA",
+        "title": "Kenshi Yonezu & Masaki Suda - Haiirotoao - Advanced Piano Solo",
+        "url": "https://music.youtube.com/watch?v=sIkD8WolBrA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 369
+      },
+      {
+        "_type": "url",
+        "id": "w7wQu_DD8CE",
+        "title": "「ヒバナ (Hibana)」を弾いてみた【ピアノ】",
+        "url": "https://music.youtube.com/watch?v=w7wQu_DD8CE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 215
+      },
+      {
+        "_type": "url",
+        "id": "6iGVSzLjW5w",
+        "title": "【Orangestar、夏背】 MOON-VINE弾いてみた【ピアノ】",
+        "url": "https://music.youtube.com/watch?v=6iGVSzLjW5w",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 238
+      },
+      {
+        "_type": "url",
+        "id": "6pul7vul7BA",
+        "title": "flos - R Sound Design (Piano Cover) / 深根",
+        "url": "https://music.youtube.com/watch?v=6pul7vul7BA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 298
+      },
+      {
+        "_type": "url",
+        "id": "9ELaTGB32kw",
+        "title": "Drowning Love - Chasing Kou",
+        "url": "https://music.youtube.com/watch?v=9ELaTGB32kw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 114
+      }
+    ]
+  },
+  {
+    "input": "https://music.youtube.com/watch?v=TmOxWzPJYDg&list=PLRUpITKq4Rhr6VaItIHJ_4bQWQ-xN-lWp",
+    "extract_flat": "in_playlist",
+    "_type": "playlist",
+    "id": "PLRUpITKq4Rhr6VaItIHJ_4bQWQ-xN-lWp",
+    "title": "完全法克",
+    "extractor_key": "YoutubeTab",
+    "webpage_url": "https://www.youtube.com/playlist?list=PLRUpITKq4Rhr6VaItIHJ_4bQWQ-xN-lWp",
+    "url": null,
+    "playlist_count": 82,
+    "availability": "public",
+    "entries": [
+      {
+        "_type": "url",
+        "id": "TmOxWzPJYDg",
+        "title": "MOVE YOUR HIPS",
+        "url": "https://music.youtube.com/watch?v=TmOxWzPJYDg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 99
+      },
+      {
+        "_type": "url",
+        "id": "sjmcXTn7rqI",
+        "title": "Fendi 2",
+        "url": "https://music.youtube.com/watch?v=sjmcXTn7rqI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 91
+      },
+      {
+        "_type": "url",
+        "id": "gwcGlvbeAjo",
+        "title": "ADRENALINA",
+        "url": "https://music.youtube.com/watch?v=gwcGlvbeAjo",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 99
+      },
+      {
+        "_type": "url",
+        "id": "M0aRqa7WB2U",
+        "title": "HU HU HU HU",
+        "url": "https://music.youtube.com/watch?v=M0aRqa7WB2U",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 68
+      },
+      {
+        "_type": "url",
+        "id": "nw3Pbqpnq_I",
+        "title": "CALA BOCA PXTA (Slowed)",
+        "url": "https://music.youtube.com/watch?v=nw3Pbqpnq_I",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 82
+      },
+      {
+        "_type": "url",
+        "id": "X5H9Qkep8RY",
+        "title": "CALA BOCA",
+        "url": "https://music.youtube.com/watch?v=X5H9Qkep8RY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 74
+      },
+      {
+        "_type": "url",
+        "id": "6dgnS9kuFBY",
+        "title": "Tipo Nino Vs Kabrinha (Slowed)",
+        "url": "https://music.youtube.com/watch?v=6dgnS9kuFBY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 222
+      },
+      {
+        "_type": "url",
+        "id": "Q5_L-cQ9N24",
+        "title": "GAST (Slowed)",
+        "url": "https://music.youtube.com/watch?v=Q5_L-cQ9N24",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 130
+      },
+      {
+        "_type": "url",
+        "id": "y5DXZbdO6Bg",
+        "title": "DEFF (Slowed)",
+        "url": "https://music.youtube.com/watch?v=y5DXZbdO6Bg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 110
+      },
+      {
+        "_type": "url",
+        "id": "BLqxSY9x1kc",
+        "title": "SILENT (Slowed)",
+        "url": "https://music.youtube.com/watch?v=BLqxSY9x1kc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 95
+      },
+      {
+        "_type": "url",
+        "id": "QJJQi5i1KWw",
+        "title": "WANNA",
+        "url": "https://music.youtube.com/watch?v=QJJQi5i1KWw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 125
+      },
+      {
+        "_type": "url",
+        "id": "XyMFRFh_6jU",
+        "title": "MIYRA",
+        "url": "https://music.youtube.com/watch?v=XyMFRFh_6jU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 129
+      },
+      {
+        "_type": "url",
+        "id": "x3gFWay_4I8",
+        "title": "LIGHT (Slowed)",
+        "url": "https://music.youtube.com/watch?v=x3gFWay_4I8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 152
+      },
+      {
+        "_type": "url",
+        "id": "JaJoRGgzOL0",
+        "title": "Eu Sento Gabu! (Hardstyle Remix)",
+        "url": "https://music.youtube.com/watch?v=JaJoRGgzOL0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 82
+      },
+      {
+        "_type": "url",
+        "id": "0wpre-9KEgc",
+        "title": "GRAU (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=0wpre-9KEgc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 128
+      },
+      {
+        "_type": "url",
+        "id": "rUMDSrbAuNI",
+        "title": "SOUL (Slowed)",
+        "url": "https://music.youtube.com/watch?v=rUMDSrbAuNI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 92
+      },
+      {
+        "_type": "url",
+        "id": "BDlpJuJaBe4",
+        "title": "VOID (Slowed)",
+        "url": "https://music.youtube.com/watch?v=BDlpJuJaBe4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 135
+      },
+      {
+        "_type": "url",
+        "id": "govZ7zsFrV0",
+        "title": "NIGHTMARE II",
+        "url": "https://music.youtube.com/watch?v=govZ7zsFrV0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 136
+      },
+      {
+        "_type": "url",
+        "id": "0SvaSqCIjb4",
+        "title": "DESIRE",
+        "url": "https://music.youtube.com/watch?v=0SvaSqCIjb4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 100
+      },
+      {
+        "_type": "url",
+        "id": "8jero8Ny8OE",
+        "title": "CYRAX",
+        "url": "https://music.youtube.com/watch?v=8jero8Ny8OE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 92
+      },
+      {
+        "_type": "url",
+        "id": "6TCKlNAVGME",
+        "title": "PUCH II",
+        "url": "https://music.youtube.com/watch?v=6TCKlNAVGME",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 104
+      },
+      {
+        "_type": "url",
+        "id": "y5UZ-VjA8uI",
+        "title": "LUMI (Slowed)",
+        "url": "https://music.youtube.com/watch?v=y5UZ-VjA8uI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 118
+      },
+      {
+        "_type": "url",
+        "id": "jB8mGXuYTSg",
+        "title": "VISION II (Slowed)",
+        "url": "https://music.youtube.com/watch?v=jB8mGXuYTSg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 137
+      },
+      {
+        "_type": "url",
+        "id": "N5kcpkQuNv8",
+        "title": "VISION (Slowed)",
+        "url": "https://music.youtube.com/watch?v=N5kcpkQuNv8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 145
+      },
+      {
+        "_type": "url",
+        "id": "vzGKQTmgzvA",
+        "title": "LIMPA (Slowed)",
+        "url": "https://music.youtube.com/watch?v=vzGKQTmgzvA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 105
+      },
+      {
+        "_type": "url",
+        "id": "9ZMeMgpDERs",
+        "title": "HAZA (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=9ZMeMgpDERs",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 166
+      },
+      {
+        "_type": "url",
+        "id": "MssGC_GiMQ4",
+        "title": "PUCH III",
+        "url": "https://music.youtube.com/watch?v=MssGC_GiMQ4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 113
+      },
+      {
+        "_type": "url",
+        "id": "XoNhoKMvVGw",
+        "title": "VAZIO II",
+        "url": "https://music.youtube.com/watch?v=XoNhoKMvVGw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 104
+      },
+      {
+        "_type": "url",
+        "id": "fxuyPBcnzXA",
+        "title": "ACIDO",
+        "url": "https://music.youtube.com/watch?v=fxuyPBcnzXA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 76
+      },
+      {
+        "_type": "url",
+        "id": "aOysIaPMKvE",
+        "title": "STRUCT (Slowed)",
+        "url": "https://music.youtube.com/watch?v=aOysIaPMKvE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 122
+      },
+      {
+        "_type": "url",
+        "id": "F4DaMdsijwE",
+        "title": "VISION",
+        "url": "https://music.youtube.com/watch?v=F4DaMdsijwE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 110
+      },
+      {
+        "_type": "url",
+        "id": "YPYP4Ki5Pt4",
+        "title": "PHASE",
+        "url": "https://music.youtube.com/watch?v=YPYP4Ki5Pt4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 118
+      },
+      {
+        "_type": "url",
+        "id": "rGxqD6ucdZg",
+        "title": "PUCH",
+        "url": "https://music.youtube.com/watch?v=rGxqD6ucdZg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 93
+      },
+      {
+        "_type": "url",
+        "id": "6TM1tnecVh4",
+        "title": "ONYX (Slowed)",
+        "url": "https://music.youtube.com/watch?v=6TM1tnecVh4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 133
+      },
+      {
+        "_type": "url",
+        "id": "SJDtXEQEEQg",
+        "title": "ACIDO III",
+        "url": "https://music.youtube.com/watch?v=SJDtXEQEEQg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 84
+      },
+      {
+        "_type": "url",
+        "id": "iS_8v1tos0U",
+        "title": "AKAI (Slowed)",
+        "url": "https://music.youtube.com/watch?v=iS_8v1tos0U",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 97
+      },
+      {
+        "_type": "url",
+        "id": "grZutDOjAis",
+        "title": "ACIDO 2",
+        "url": "https://music.youtube.com/watch?v=grZutDOjAis",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 83
+      },
+      {
+        "_type": "url",
+        "id": "Wu_wk1k16b8",
+        "title": "WISTED (Slowed)",
+        "url": "https://music.youtube.com/watch?v=Wu_wk1k16b8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 132
+      },
+      {
+        "_type": "url",
+        "id": "gwcuOXNR3js",
+        "title": "HAZA II",
+        "url": "https://music.youtube.com/watch?v=gwcuOXNR3js",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 98
+      },
+      {
+        "_type": "url",
+        "id": "2_iU_uOlB7Y",
+        "title": "VYSE",
+        "url": "https://music.youtube.com/watch?v=2_iU_uOlB7Y",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 92
+      },
+      {
+        "_type": "url",
+        "id": "Vq2cqY4vBkI",
+        "title": "ACIDO III (Slowed)",
+        "url": "https://music.youtube.com/watch?v=Vq2cqY4vBkI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 94
+      },
+      {
+        "_type": "url",
+        "id": "rJUyjMbl078",
+        "title": "ACIDO (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=rJUyjMbl078",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 99
+      },
+      {
+        "_type": "url",
+        "id": "bJdu03BmDLE",
+        "title": "unison",
+        "url": "https://music.youtube.com/watch?v=bJdu03BmDLE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 109
+      },
+      {
+        "_type": "url",
+        "id": "g2l8vMQmsuY",
+        "title": "VYSE (Slowed)",
+        "url": "https://music.youtube.com/watch?v=g2l8vMQmsuY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 103
+      },
+      {
+        "_type": "url",
+        "id": "DVQmSQZDuOs",
+        "title": "HUEGO (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=DVQmSQZDuOs",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 132
+      },
+      {
+        "_type": "url",
+        "id": "fSb4TdhI22U",
+        "title": "Toma Saturno",
+        "url": "https://music.youtube.com/watch?v=fSb4TdhI22U",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 141
+      },
+      {
+        "_type": "url",
+        "id": "xodUZuSLwqA",
+        "title": "LOST IN TIME (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=xodUZuSLwqA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 158
+      },
+      {
+        "_type": "url",
+        "id": "sfkUAMrF8G8",
+        "title": "PSYHO - Slowed",
+        "url": "https://music.youtube.com/watch?v=sfkUAMrF8G8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 107
+      },
+      {
+        "_type": "url",
+        "id": "lYufya-u-ao",
+        "title": "ESTRELA BAILANTE (Super Slowed)",
+        "url": "https://music.youtube.com/watch?v=lYufya-u-ao",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 142
+      },
+      {
+        "_type": "url",
+        "id": "SI-SCZ8Ppyk",
+        "title": "DISTY",
+        "url": "https://music.youtube.com/watch?v=SI-SCZ8Ppyk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 93
+      },
+      {
+        "_type": "url",
+        "id": "Ss7xjKj9LdQ",
+        "title": "BORTE",
+        "url": "https://music.youtube.com/watch?v=Ss7xjKj9LdQ",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 87
+      },
+      {
+        "_type": "url",
+        "id": "hOpcm6UM1tM",
+        "title": "LIARY (Slowed)",
+        "url": "https://music.youtube.com/watch?v=hOpcm6UM1tM",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 109
+      },
+      {
+        "_type": "url",
+        "id": "5PUSVRmNArg",
+        "title": "Fendi 2 (Slowed)",
+        "url": "https://music.youtube.com/watch?v=5PUSVRmNArg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 97
+      },
+      {
+        "_type": "url",
+        "id": "gvlVRRC7sXk",
+        "title": "QUANTUM (Slowed)",
+        "url": "https://music.youtube.com/watch?v=gvlVRRC7sXk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 110
+      },
+      {
+        "_type": "url",
+        "id": "GNF5g6EgHWc",
+        "title": "Illusion (Slowed)",
+        "url": "https://music.youtube.com/watch?v=GNF5g6EgHWc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 97
+      },
+      {
+        "_type": "url",
+        "id": "JQvLv6GiNqY",
+        "title": "Piercing Light Funk",
+        "url": "https://music.youtube.com/watch?v=JQvLv6GiNqY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 223
+      },
+      {
+        "_type": "url",
+        "id": "poWinoMOTgU",
+        "title": "QUANTUM",
+        "url": "https://music.youtube.com/watch?v=poWinoMOTgU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 101
+      },
+      {
+        "_type": "url",
+        "id": "Bd5QDzWnD9Y",
+        "title": "unison (Slowed)",
+        "url": "https://music.youtube.com/watch?v=Bd5QDzWnD9Y",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 119
+      },
+      {
+        "_type": "url",
+        "id": "RHXoG6O8XHs",
+        "title": "FOCUS",
+        "url": "https://music.youtube.com/watch?v=RHXoG6O8XHs",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 101
+      },
+      {
+        "_type": "url",
+        "id": "qRN1rYeDoB8",
+        "title": "plan b",
+        "url": "https://music.youtube.com/watch?v=qRN1rYeDoB8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 102
+      },
+      {
+        "_type": "url",
+        "id": "FSVy9wIE_sY",
+        "title": "Fendi 2 (Speedup)",
+        "url": "https://music.youtube.com/watch?v=FSVy9wIE_sY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 85
+      },
+      {
+        "_type": "url",
+        "id": "w9verx87Nvc",
+        "title": "Целуй 2.0",
+        "url": "https://music.youtube.com/watch?v=w9verx87Nvc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 116
+      },
+      {
+        "_type": "url",
+        "id": "WvJpZCvPlos",
+        "title": "TOKYO GAMES #jerseyclub",
+        "url": "https://music.youtube.com/watch?v=WvJpZCvPlos",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 186
+      },
+      {
+        "_type": "url",
+        "id": "nrO6BEO14F8",
+        "title": "STRUCTURE",
+        "url": "https://music.youtube.com/watch?v=nrO6BEO14F8",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 102
+      },
+      {
+        "_type": "url",
+        "id": "whHAIZTPhnY",
+        "title": "AMOR DEBIL",
+        "url": "https://music.youtube.com/watch?v=whHAIZTPhnY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 80
+      },
+      {
+        "_type": "url",
+        "id": "9Q4Ew4i5eqQ",
+        "title": "CONTIGO",
+        "url": "https://music.youtube.com/watch?v=9Q4Ew4i5eqQ",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 105
+      },
+      {
+        "_type": "url",
+        "id": "CIFbZIgtRHk",
+        "title": "EXPLICACION",
+        "url": "https://music.youtube.com/watch?v=CIFbZIgtRHk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 111
+      },
+      {
+        "_type": "url",
+        "id": "Wpp18YpZOC4",
+        "title": "LUZ",
+        "url": "https://music.youtube.com/watch?v=Wpp18YpZOC4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 119
+      },
+      {
+        "_type": "url",
+        "id": "wqcjYKcyYO4",
+        "title": "STRUCTURE",
+        "url": "https://music.youtube.com/watch?v=wqcjYKcyYO4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 102
+      },
+      {
+        "_type": "url",
+        "id": "kiMagWktGkw",
+        "title": "VAI TOCAR",
+        "url": "https://music.youtube.com/watch?v=kiMagWktGkw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 112
+      },
+      {
+        "_type": "url",
+        "id": "VTgwvYX3bmY",
+        "title": "POR MI MENTE",
+        "url": "https://music.youtube.com/watch?v=VTgwvYX3bmY",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 99
+      },
+      {
+        "_type": "url",
+        "id": "9yu0kz5WgXE",
+        "title": "IG",
+        "url": "https://music.youtube.com/watch?v=9yu0kz5WgXE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 108
+      },
+      {
+        "_type": "url",
+        "id": "EXTR20fy2qs",
+        "title": "ENTAO",
+        "url": "https://music.youtube.com/watch?v=EXTR20fy2qs",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 135
+      },
+      {
+        "_type": "url",
+        "id": "-60Nid5E-_Y",
+        "title": "SEM ESPACO",
+        "url": "https://music.youtube.com/watch?v=-60Nid5E-_Y",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 107
+      },
+      {
+        "_type": "url",
+        "id": "cgf_yLP_NEo",
+        "title": "MURALLA",
+        "url": "https://music.youtube.com/watch?v=cgf_yLP_NEo",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 79
+      },
+      {
+        "_type": "url",
+        "id": "z4qW2JCUGCU",
+        "title": "PLANETA",
+        "url": "https://music.youtube.com/watch?v=z4qW2JCUGCU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 114
+      },
+      {
+        "_type": "url",
+        "id": "UDr0kn5YNVI",
+        "title": "MONTAGEM SONATA (Slowed)",
+        "url": "https://music.youtube.com/watch?v=UDr0kn5YNVI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 115
+      },
+      {
+        "_type": "url",
+        "id": "7srkkjvqe0s",
+        "title": "MONTAGEM ELDER (SLOWED)",
+        "url": "https://music.youtube.com/watch?v=7srkkjvqe0s",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 101
+      },
+      {
+        "_type": "url",
+        "id": "UjDcqypoAyI",
+        "title": "COLOCAD4O",
+        "url": "https://music.youtube.com/watch?v=UjDcqypoAyI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 122
+      },
+      {
+        "_type": "url",
+        "id": "qGrzIP9xK2M",
+        "title": "Montagem Limerencia",
+        "url": "https://music.youtube.com/watch?v=qGrzIP9xK2M",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 82
+      },
+      {
+        "_type": "url",
+        "id": "3GNuL2lu41w",
+        "title": "passion",
+        "url": "https://music.youtube.com/watch?v=3GNuL2lu41w",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 133
+      },
+      {
+        "_type": "url",
+        "id": "sMaU2enZF5w",
+        "title": "Chopin - Fantaisie Impromptu (meganeko Remix)",
+        "url": "https://music.youtube.com/watch?v=sMaU2enZF5w",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 189
+      }
+    ]
+  },
+  {
+    "input": "https://www.youtube.com/watch?v=IpqXGZK8PPE&list=PLJwNzYa-a1No",
+    "extract_flat": "in_playlist",
+    "_type": "playlist",
+    "id": "PLJwNzYa-a1No",
+    "title": "random",
+    "extractor_key": "YoutubeTab",
+    "webpage_url": "https://www.youtube.com/playlist?list=PLJwNzYa-a1No",
+    "url": null,
+    "playlist_count": 27,
+    "availability": "public",
+    "entries": [
+      {
+        "_type": "url",
+        "id": "IpqXGZK8PPE",
+        "title": "【ピアノ】抜錨／ナナホシ管弦楽団 を弾いてみた。",
+        "url": "https://www.youtube.com/watch?v=IpqXGZK8PPE",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 219
+      },
+      {
+        "_type": "url",
+        "id": "oXjpSaQbqkw",
+        "title": "プロポーズ propose (Piano Cover) | 9lana ver. | 可不 KAFU",
+        "url": "https://www.youtube.com/watch?v=oXjpSaQbqkw",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 241
+      },
+      {
+        "_type": "url",
+        "id": "Ao3CHTYPGS4",
+        "title": "【ロストアンブレラ(Lost Umbrella)Piano Cover】稲葉曇",
+        "url": "https://www.youtube.com/watch?v=Ao3CHTYPGS4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 205
+      },
+      {
+        "_type": "url",
+        "id": "D-Re7QRhk3Y",
+        "title": "It was a very nice June - Eight (Piano Cover)",
+        "url": "https://www.youtube.com/watch?v=D-Re7QRhk3Y",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 326
+      },
+      {
+        "_type": "url",
+        "id": "mhdps7Mu5SQ",
+        "title": "【ピアノ】アンノウン・マザーグース／wowaka を弾いてみた。",
+        "url": "https://www.youtube.com/watch?v=mhdps7Mu5SQ",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 280
+      },
+      {
+        "_type": "url",
+        "id": "y9GzfbEHZRI",
+        "title": "【ピアノ】ロウワー（Lower one's eyes）／ぬゆり を弾いてみた。",
+        "url": "https://www.youtube.com/watch?v=y9GzfbEHZRI",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 235
+      },
+      {
+        "_type": "url",
+        "id": "O9nWtdJ9jf4",
+        "title": "melt bitter / さとうもか",
+        "url": "https://www.youtube.com/watch?v=O9nWtdJ9jf4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 305
+      },
+      {
+        "_type": "url",
+        "id": "UI3Et-bfHrk",
+        "title": "「グッバイ宣言（Goodbye Sengen）」を弾いてみた【ピアノ】",
+        "url": "https://www.youtube.com/watch?v=UI3Et-bfHrk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 176
+      },
+      {
+        "_type": "url",
+        "id": "neIttgohovk",
+        "title": "アスノヨゾラ哨戒班 (Night Sky Patrol of Tomorrow) - Orangestar (feat. IA) | Piano cover",
+        "url": "https://www.youtube.com/watch?v=neIttgohovk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 178
+      },
+      {
+        "_type": "url",
+        "id": "brM_r50617I",
+        "title": "【ピアノカバー】僕をそんな目で見ないで  Don't look at me in that way【piano cover】",
+        "url": "https://www.youtube.com/watch?v=brM_r50617I",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 408
+      },
+      {
+        "_type": "url",
+        "id": "dNf8VbHp5NA",
+        "title": "【ヨルシカ】「アポリア」Piano arrangement",
+        "url": "https://www.youtube.com/watch?v=dNf8VbHp5NA",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 230
+      },
+      {
+        "_type": "url",
+        "id": "bekLqcuEm9A",
+        "title": "「天ノ弱」（Amanojaku）Emotional Piano Cover｜SLSMusic",
+        "url": "https://www.youtube.com/watch?v=bekLqcuEm9A",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 366
+      },
+      {
+        "_type": "url",
+        "id": "slCaWM_AH8Q",
+        "title": "【耳コピ】ずうっといっしょ！キタニタツヤ 弾いてみた【かふねピアノアレンジ】",
+        "url": "https://www.youtube.com/watch?v=slCaWM_AH8Q",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 184
+      },
+      {
+        "_type": "url",
+        "id": "Frrd5hy-llk",
+        "title": "siinamota - Young Girl A (Piano + Sheet Music Animation)",
+        "url": "https://www.youtube.com/watch?v=Frrd5hy-llk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 257
+      },
+      {
+        "_type": "url",
+        "id": "NW370z0Icls",
+        "title": "Henceforth - Orangestar (Piano Cover)",
+        "url": "https://www.youtube.com/watch?v=NW370z0Icls",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 261
+      },
+      {
+        "_type": "url",
+        "id": "olYJgKPaVF0",
+        "title": "【ピアノ】Grievous Lady 弾いてみた【Arcaea】",
+        "url": "https://www.youtube.com/watch?v=olYJgKPaVF0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 145
+      },
+      {
+        "_type": "url",
+        "id": "30wxTCmiUVk",
+        "title": "[ピアノ楽譜]抜錨/ナナホシ管弦楽団",
+        "url": "https://www.youtube.com/watch?v=30wxTCmiUVk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 203
+      },
+      {
+        "_type": "url",
+        "id": "9ZH-QvunOZc",
+        "title": "【ピアノ】蜜月アン・ドゥ・トロワ ／ DATEKEN を弾いてみた。",
+        "url": "https://www.youtube.com/watch?v=9ZH-QvunOZc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 264
+      },
+      {
+        "_type": "url",
+        "id": "ckPOuHZqry0",
+        "title": "Melt - ryo (Piano Cover) / 深根",
+        "url": "https://www.youtube.com/watch?v=ckPOuHZqry0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 264
+      },
+      {
+        "_type": "url",
+        "id": "XVFOYZYwY7k",
+        "title": "「MoeChakkaFire / モエチャッカファイア」Ellen Joe's Piano Cover 🦈Zenless Zone Zero🦈 弌誠",
+        "url": "https://www.youtube.com/watch?v=XVFOYZYwY7k",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 182
+      },
+      {
+        "_type": "url",
+        "id": "YPdvv5U_nc0",
+        "title": "The Beast. - スペクタクルP 弾いてみた(ピアノソロ)【かふねピアノアレンジ】",
+        "url": "https://www.youtube.com/watch?v=YPdvv5U_nc0",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 178
+      },
+      {
+        "_type": "url",
+        "id": "jR8aMO9GBM4",
+        "title": "【楽譜あり】抜錨/ナナホシ管弦楽団 feat. 巡音ルカ（ピアノソロ中級～上級）【ピアノアレンジ楽譜】",
+        "url": "https://www.youtube.com/watch?v=jR8aMO9GBM4",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 212
+      },
+      {
+        "_type": "url",
+        "id": "65EMWkVJOKU",
+        "title": "Ghost In A Flower - Yorushika (Piano Cover) / 深根",
+        "url": "https://www.youtube.com/watch?v=65EMWkVJOKU",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 266
+      },
+      {
+        "_type": "url",
+        "id": "cVYNbdOnwuc",
+        "title": "丸の内サディスティック / 椎名林檎 【ピアノカバー】",
+        "url": "https://www.youtube.com/watch?v=cVYNbdOnwuc",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 237
+      },
+      {
+        "_type": "url",
+        "id": "BAFH1Bv1bZg",
+        "title": "「熱異常（Heat abnormal）」を弾いてみた【ピアノ】",
+        "url": "https://www.youtube.com/watch?v=BAFH1Bv1bZg",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 248
+      },
+      {
+        "_type": "url",
+        "id": "TDQeX2luuLk",
+        "title": "유우리 - 베텔기우스 피아노로 개쩔게 치기",
+        "url": "https://www.youtube.com/watch?v=TDQeX2luuLk",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 262
+      },
+      {
+        "_type": "url",
+        "id": "F1288m-zr0o",
+        "title": "Aun no Beats / Hanyu Maigo (Piano Cover) / 深根",
+        "url": "https://www.youtube.com/watch?v=F1288m-zr0o",
+        "webpage_url": null,
+        "ie_key": "Youtube",
+        "availability": null,
+        "duration": 224
+      }
+    ]
+  }
+]

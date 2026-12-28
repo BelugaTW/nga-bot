@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="dashboard-token" content="__DASHBOARD_TOKEN__">
+  <title>伺服器控制台</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="guild-rail" aria-label="伺服器切換">
+      <div class="rail-brand" title="Bot 控制台">B</div>
+      <div class="rail-divider"></div>
+      <div id="guild-rail-list" class="rail-list"></div>
+      <button id="rail-refresh" class="rail-action" title="重新整理" aria-label="重新整理">↻</button>
+    </aside>
+    <aside class="side-panel">
+      <div class="side-server"><span id="side-avatar"></span><div><strong id="side-name">載入中</strong><small id="side-id">伺服器</small></div></div>
+      <div class="side-status"><span class="status-dot"></span><span id="side-bot-status">連線中</span></div>
+      <nav aria-label="伺服器選單">
+        <span class="nav-label">總覽</span>
+        <a class="nav-link active" href="#overview">▦ <span>伺服器總覽</span></a>
+        <span class="nav-label">設定</span>
+        <a class="nav-link" href="#channels"># <span>偵測頻道</span></a>
+        <a class="nav-link" href="#keywords">▤ <span>關鍵字計數</span></a>
+        <a class="nav-link" href="#responses">◈ <span>自動回覆</span></a>
+        <a class="nav-link" href="#message">✉ <span>發送訊息</span></a>
+        <span class="nav-label">管理</span>
+        <a class="nav-link" href="#tools">⚙ <span>維護工具</span></a>
+      </nav>
+      <div class="side-foot">本機控制台<br><small>127.0.0.1 · 每 60 秒更新</small></div>
+    </aside>
+    <main class="content">
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+      <header class="page-header"><div class="header-identity"><span id="header-avatar"></span><div><span class="eyebrow">SERVER DASHBOARD</span><h1 id="server-name">載入中</h1><p id="server-meta">伺服器狀態</p></div></div><button id="refresh" class="button subtle">↻ 重新整理</button></header>
+      <div class="update-line"><span class="live-dot"></span><span id="updated">正在取得狀態…</span><span>每分鐘自動更新</span></div>
+      <section id="overview" class="section">
+        <div class="section-title"><div><span class="eyebrow">OVERVIEW</span><h2>伺服器總覽</h2></div></div>
+        <div class="stats">
+          <article class="stat"><span>機器人</span><div class="stat-identity"><span id="bot-avatar"></span><strong id="bot-name">載入中</strong></div><small id="bot-status">等待連線</small></article>
+          <article class="stat"><span>資料庫</span><strong id="db-status">—</strong><small>排行榜資料來源</small></article>
+          <article class="stat"><span>偵測頻道</span><strong id="enabled-count">—</strong><small id="channel-total">共 0 個文字頻道</small></article>
+          <article class="stat"><span>音樂佇列</span><strong id="queue-count">—</strong><small id="queue-detail">目前未播放</small></article>
+        </div>
+        <div class="cards-two">
+          <article class="card"><div class="card-head"><div><h3>計數排行榜</h3><p>跨伺服器累計，所有伺服器共用</p></div><span class="pill">TOP 10</span></div><div id="leaderboard" class="list-empty">載入中…</div></article>
+          <article class="card"><div class="card-head"><div><h3>音樂狀態</h3><p>此伺服器目前播放與待播歌曲</p></div><span class="pill">LIVE</span></div><div id="music" class="list-empty">載入中…</div></article>
+        </div>
+      </section>
+      <section id="channels" class="section">
+        <div class="section-title"><div><span class="eyebrow">DETECTION</span><h2>偵測頻道</h2><p>只有啟用的頻道會偵測關鍵字、計數與自動回覆。</p></div><span id="channel-count" class="pill">0 個頻道</span></div>
+        <article class="card"><div id="channel-list" class="channel-list list-empty">載入中…</div></article>
+      </section>
+      <section id="keywords" class="section rule-page" data-kind="keyword">
+        <div class="section-title"><div><span class="eyebrow">COUNTING</span><h2>關鍵字計數</h2><p>各伺服器繼承全域權重；變更只影響未來計數。</p></div></div>
+        <label>搜尋關鍵字<input class="rule-search" type="search" placeholder="搜尋關鍵字"></label>
+        <article class="card rule-block"><h3>全域關鍵字</h3><div class="rule-list" data-scope="global"></div></article>
+        <article class="card rule-block"><h3>目前伺服器專屬關鍵字</h3><div class="rule-list" data-scope="custom"></div></article>
+        <article class="card rule-block"><h3>目前伺服器個別覆寫規則</h3><div class="rule-list" data-scope="override"></div></article>
+      </section>
+      <section id="responses" class="section rule-page" data-kind="response">
+        <div class="section-title"><div><span class="eyebrow">AUTOMATION</span><h2>自動回覆</h2><p>大小寫敏感，依順序比對；多個隨機回覆請用 | 分隔。</p></div></div>
+        <label>搜尋關鍵字<input class="rule-search" type="search" placeholder="搜尋關鍵字"></label>
+        <article class="card rule-block"><h3>全域自動回覆</h3><div class="rule-list" data-scope="global"></div></article>
+        <article class="card rule-block"><h3>目前伺服器專屬自動回覆</h3><div class="rule-list" data-scope="custom"></div></article>
+        <article class="card rule-block"><h3>目前伺服器個別覆寫</h3><div class="rule-list" data-scope="override"></div></article>
+      </section>
+      <section id="message" class="section">
+        <div class="section-title"><div><span class="eyebrow">MESSAGE</span><h2>發送訊息</h2><p>以 bot 身分發送至此伺服器；@ 提及不會觸發通知。</p></div></div>
+        <article class="card"><form id="message-form" class="stack"><label>文字頻道<select id="message-channel" required></select></label><label>訊息<textarea id="message-content" maxlength="2000" required rows="5" placeholder="輸入要發送的訊息"></textarea></label><div class="form-actions"><span id="message-target" class="muted">請選擇伺服器</span><button class="button primary" type="submit">發送訊息</button></div></form></article>
+      </section>
+      <section id="tools" class="section">
+        <div class="section-title"><div><span class="eyebrow">MAINTENANCE</span><h2>維護工具</h2><p>以下操作會作用於整個 bot。</p></div></div>
+        <div class="tool-grid"><article class="card tool-card"><div><h3>同步斜線指令</h3><p>將目前指令同步到 Discord。</p></div><button id="sync" class="button subtle">立即同步</button></article><article class="card tool-card"><div><h3>重新載入模組</h3><p>重載 Cog；音樂播放會中斷。</p></div><button id="reload" class="button subtle">重新載入</button></article><article class="card tool-card"><div><h3>完整重新啟動</h3><p>關閉並重新啟動 Python 程序。</p></div><button id="restart" class="button subtle">重新啟動</button></article></div>
+      </section>
+      <footer>本機管理介面 · 只在 bot 執行時可用</footer>
+    </main>
+  </div>
+</body>
+</html>

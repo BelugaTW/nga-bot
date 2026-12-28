@@ -2,3 +2,15 @@
 __pycache__/
 *.pyc
 .venv/
+.cache
+.uv-cache/
+*.log
+*.log.*
+auto_responses.json
+*.tmp
+.backups/
+detection_channels.json
+keyword_rules.json
+response_rules.json
+*.pre-rules.bak
+*.defaults.bak
