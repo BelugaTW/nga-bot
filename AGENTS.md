@@ -13,8 +13,8 @@
 
 ## 技術棧
 
-- 資料庫：PostgreSQL，用 asyncpg 存取。
-- 後端：Python 3.14，用 uv 管理環境與依賴，ruff 負責格式化與 lint，pyright 負責型別檢查。
+- 資料庫：PostgreSQL，用 asyncpg 存取。計數、規則、偵測頻道等持久資料都以它為準，不新增 JSON 或其他儲存方式。
+- 後端：Python 3.14，用 uv 管理環境與依賴，ruff 負責格式化與 lint，pyright 負責型別檢查。後台 API 用 FastAPI。
 - 前端：Vue 3、TypeScript、Vite，用 pnpm 管理依賴。
 - 不引入功能重疊的替代品。要換技術或新增執行時依賴，先問。
 - 新增與修改的 Python 程式都要有型別標註。不用 `Any`、`# type: ignore` 或放寬設定來掩蓋錯誤。
@@ -49,8 +49,8 @@
 - 網頁後台只綁定 `127.0.0.1`，保留既有的 Host、Origin 與 token 檢查。
 - 規則只能從網頁後台修改，Discord 端只提供查詢。
 - 沒設定偵測頻道就不偵測，私訊也不偵測。
-- JSON 設定用 `write_json_atomic()` 寫入。檔案損壞時要報錯，不可默默覆蓋。
-- 不阻塞事件迴圈。後台的 HTTP 請求在其他執行緒處理，要操作 bot 時必須排回 bot 的事件迴圈。
+- 尚未搬進 PostgreSQL 的 JSON 設定用 `write_json_atomic()` 寫入。檔案損壞時要報錯，不可默默覆蓋。
+- 不阻塞事件迴圈。從其他執行緒或事件迴圈操作 bot 時，必須排回 bot 的事件迴圈。
 - 修改音樂功能時，保留每個伺服器的鎖與 session 檢查，避免舊的解析結果或回呼影響新的播放。
 - `reload` 只重載 Cog。改到 Cog 以外的 Python 模組時，提醒使用者完整重啟；新增或修改斜線指令時，提醒執行 `sync`。
 
@@ -76,7 +76,7 @@ uv run python -m unittest -v test_rule_settings test_rule_runtime
 ```
 
 - 專案還沒有 `pyproject.toml` 時，測試改用 `uv run --no-project --with-requirements requirements.txt python …` 執行；ruff 與 pyright 至少不能新增錯誤，並在回報裡寫明檢查方式。
-- 改到前端時，另外執行 `pnpm --dir web build`，其中要包含型別檢查。前端還沒有 `package.json` 時略過這項。
+- 改到前端時，另外執行 `pnpm --dir frontend build`，其中要包含型別檢查。前端還沒有 `package.json` 時略過這項。
 - 改到網頁時，在瀏覽器確認畫面與操作；沒看過就在回報裡寫明。
 - 改到資料庫升級或音訊處理時，再執行 `uv run python integration_checks.py`。它會連到 `.env` 指定的 PostgreSQL，但只使用臨時表。
 - `uv run python integration_checks.py --youtube` 會使用網路，只在改到 YouTube 解析時執行。
